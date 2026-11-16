@@ -153,3 +153,7 @@ Notes for the live runs:
   the simulation are done while Vivado runs.
 - A bitstream for `examples/spec_example.txt` is built before the demo as a backup.
 - To change only input values there is no rebuild: reset, set SW, press LOAD.
+
+## Use of AI tools
+
+Following the course AI policy, parts of this project were AI-assisted. We used Claude (by Anthropic) to help write and debug some of the code. All design decisions were ours. We reviewed every AI-assisted part, tested it, and checked that it meets the assignment requirements. We understand the code and can explain it during the demo.
